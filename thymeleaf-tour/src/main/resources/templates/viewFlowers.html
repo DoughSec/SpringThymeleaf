@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Flowers</title>
+</head>
+<body>
+
+<h2>Flowers</h2>
+<table border="1">
+    <tr th:each="flower : ${flowers}">
+        <td th:text="${flower}"></td>
+    </tr>
+</table>
+
+<h2>Cities</h2>
+<table border="1">
+    <tr th:each="city : ${cities}">
+        <td th:text="${city}"></td>
+    </tr>
+</table>
+
+</body>
+</html>
